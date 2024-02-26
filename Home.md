@@ -57,6 +57,34 @@
 >     Method return a Integer variable of the number of entries inside the addressbook
 >     Big O is O(1)
 
+***
+## Section B: JavaDoc URL
+
+***
+## Section C: UML/Design
+
+***
+## Section D: Working Screenshots 
+
+**1) Work Instance A:** \
+<img width="741" alt="Screenshot 2024-02-25 at 5 48 34 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/6c2c84db-21a0-4b6b-8df9-eb0f7553595b"> \
+<img width="480" alt="Screenshot 2024-02-25 at 5 49 19 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/11ab8d9c-e0cc-468a-bf8f-bbc1497172ab">\
+<img width="506" alt="Screenshot 2024-02-25 at 5 49 36 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/2a5010ab-1b2d-4b64-ad41-f29620733567">\
+_**Input file:**_\
+<img width="704" alt="Screenshot 2024-02-25 at 5 54 31 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/56959807-423f-4c44-a07b-313921862a97">\
+**2) Working Instance B**\
+***
+## Section E: Commit History
+<img width="1117" alt="Screenshot 2024-02-25 at 5 34 47 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/b3c0cf5d-4c56-4663-9048-97b37cd912b6">\
+<img width="1112" alt="Screenshot 2024-02-25 at 5 33 00 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/afe23104-bfd8-4001-a4c3-d9a60711255d">\
+<img width="228" alt="Screenshot 2024-02-25 at 5 25 29 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/0fbcc282-13c0-46b5-a01c-15bcb40eeeb6">\
+
+
+***
+## Section F: Demonstrate Project
+
+***
+
 
 
 
