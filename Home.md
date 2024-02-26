@@ -91,9 +91,7 @@ _**Input file:**_\
 ## Section E: Commit History
 <img width="1117" alt="Screenshot 2024-02-25 at 5 34 47 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/b3c0cf5d-4c56-4663-9048-97b37cd912b6">\
 <img width="1112" alt="Screenshot 2024-02-25 at 5 33 00 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/afe23104-bfd8-4001-a4c3-d9a60711255d">\
-<img width="22
-<img width="525" alt="Screenshot 2024-02-25 at 6 06 07 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/d11cddf4-3c35-4444-8b60-3678ef4fc67f">
-8" alt="Screenshot 2024-02-25 at 5 25 29 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/0fbcc282-13c0-46b5-a01c-15bcb40eeeb6">\
+<img width="228" alt="Screenshot 2024-02-25 at 5 25 29 PM" src="https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/0fbcc282-13c0-46b5-a01c-15bcb40eeeb6">\
 
 
 
