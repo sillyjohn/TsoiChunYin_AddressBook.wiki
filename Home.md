@@ -32,11 +32,33 @@
 >     Big O is O(log n)
 * * **remove()**
 >     Method accept any string input as searchInput
->     Get the TreeSet inside the TreeMap base on the searchInput
->     Since application features non-complete input search, we have to loop through all entries' key and compare to the searchInput
->     
->     
->     Big O is O(log n)
+>     Get the TreeSet inside the TreeMap base on the searchInput.
+>     Since application features non-complete input search, we have to loop through all entries' key and compare to the searchInput.
+>     To do so, use .startsWith.
+>.    Print all items inside the key's value
+>     When found matched, prompt to ask user to delete one of the contacts found.
+>     The search time for the related contact, Big O is O(n*m)
+>     The remove operation, Big(O) is O(log n)
+>     Total Big O is O(n*m + log n)
+* * **find()**
+>     Method accept any string input as searchInput
+>     Get the TreeSet inside the TreeMap base on the searchInput.
+>     Since application features non-complete input search, we have to loop through all entries' key and compare to the searchInput.
+>     To do so, use .startsWith.
+>.    Print all items inside the key's value
+>     Big O is O(n*m)
+* * **readFromFile()**
+>     Method accept any string input as file name
+>     Read all data inside the file, Big O is O(m)
+>     Then parse all strings inside the file into different variables which passed to create a AddressEntry Object
+>     Put the object into the treeMap using add() method, Big O is O(log n)
+>     Big O is O(m+ log n)
+* * **getNumberOfContact()**
+>     Method return a Integer variable of the number of entries inside the addressbook
+>     Big O is O(1)
+
+
+
 
 
 
