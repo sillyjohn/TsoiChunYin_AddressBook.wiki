@@ -62,6 +62,7 @@
 
 ***
 ## Section C: UML/Design
+![newUML](https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/bd480528-84f7-4fc4-a85c-b1a5ba4f0cbc)
 
 ***
 ## Section D: Working Screenshots 
