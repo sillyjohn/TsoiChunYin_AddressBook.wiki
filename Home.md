@@ -62,7 +62,7 @@
 [https://sillyjohn.github.io/TsoiChunYin_AddressBook/](https://sillyjohn.github.io/TsoiChunYin_AddressBook/)
 ***
 ## Section C: UML/Design
-![newUML](https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/bd480528-84f7-4fc4-a85c-b1a5ba4f0cbc)
+![UMLV2 drawio](https://github.com/sillyjohn/TsoiChunYin_AddressBook/assets/63266697/dc920d92-a55b-45b7-854c-632619c4f3f5)
 
 ***
 ## Section D: Working Screenshots 
@@ -98,7 +98,7 @@ _**Input file:**_\
 
 ***
 ## Section F: Demonstrate Project
-
+[https://youtu.be/RxzpgoTuh2Y](https://youtu.be/RxzpgoTuh2Y)
 ***
 
 
